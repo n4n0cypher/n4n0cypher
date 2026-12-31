@@ -23,7 +23,7 @@
 
 I work with C# and Rust, use Linux, and build game development projects in my free time. Here I share what I learn, small utilities, and finished projects.
 
-- Currently working on: **[...]()**
+- Currently working on: **[SMS Bomber - Written By Rust](https://github.com/n4n0cypher/SMSBomber)**
 - Learning: **Cyber security**
 - Interests: **Game development, Linux, and developer tools**
 
